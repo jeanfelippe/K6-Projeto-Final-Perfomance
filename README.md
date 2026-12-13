@@ -5,6 +5,7 @@ API REST local para aulas de testes de performance com k6 e JMeter. A aplicaçã
 ## Requisitos e instalação
 
 - Node.js 18 ou superior e npm.
+- É preciso ter o k6 instalado e a API no ar (npm start). Na pasta do projeto:
 
 Na pasta do projeto:
 
