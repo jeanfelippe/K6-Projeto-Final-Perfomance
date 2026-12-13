@@ -1,0 +1,10 @@
+export const BASE_URL = __ENV.BASE_URL || 'http://127.0.0.1:3000';
+export const ADMIN_EMAIL = __ENV.ADMIN_EMAIL || 'admin@ecommerce.local';
+export const ADMIN_PASSWORD = __ENV.ADMIN_PASSWORD || '123456';
+export const CLOSED_VUS = Number(__ENV.CLOSED_VUS || 10);
+export const OPEN_PEAK_RATE = Number(__ENV.OPEN_PEAK_RATE || 15);
+export const THINK_TIME = Number(__ENV.THINK_TIME || 1);
+export const OPEN_THINK_TIME = Number(__ENV.OPEN_THINK_TIME || 0.3);
+export const STAGE_RAMP = __ENV.STAGE_RAMP || '20s';
+export const STAGE_STEADY = __ENV.STAGE_STEADY || '30s';
+export const STAGE_RAMP_DOWN = __ENV.STAGE_RAMP_DOWN || '15s';

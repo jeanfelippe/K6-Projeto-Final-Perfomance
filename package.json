@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "API didática em memória para testes de performance com k6 e JMeter",
   "main": "src/server.js",
-  "scripts": {"start":"node src/server.js", "dev":"nodemon src/server.js", "test":"jest --runInBand"},
+  "scripts": {"start":"node src/server.js", "dev":"nodemon src/server.js", "test":"jest --runInBand", "perf":"k6 run --out web-dashboard=export=reports/test-dashboard.html --summary-export=reports/k6-summary.json k6/performance.js"},
   "dependencies": {"bcryptjs":"^2.4.3", "express":"^4.21.2", "jsonwebtoken":"^9.0.2", "swagger-ui-express":"^5.0.1"},
   "devDependencies": {"jest":"^29.7.0", "nodemon":"^3.1.9", "supertest":"^7.0.0"}
 }
